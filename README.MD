@@ -171,9 +171,15 @@ The **Diaper**, **Thigh-Highs**, and **Pacifier** store their color and state da
 
 ## License
 
-**GPL-3.0-only** - see [LICENSE](LICENSE) for full terms.
+This project uses dual licensing depending on the type of file, learn more here: [`LICENSE`](LICENSE)
 
-## Author
+## Contributing
 
-**David Eichendorf** (`dev1lroot` / `DavyBoy`)  
+Pull requests are welcome if they fit the mod's theme, improve realism without breaking existing mechanics, and stay small and reviewable. Please read [CONTRIBUTING.MD](CONTRIBUTING.MD) before submitting a PR.
+
+## Author & Credits
+
+**David Eichendorf** (`dev1lroot`)  
 Contact: admin@dev1lroot.com
+
+For a full list of contributors and attribution, see [CREDITS.MD](CREDITS.MD).
